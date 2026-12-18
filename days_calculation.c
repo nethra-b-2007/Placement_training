@@ -2,7 +2,7 @@
 int main()
 {
 int dd,mm,yyyy,totalsum=0;
-scanf("%d %d %d",&dd,&mm,&yyyy);
+scanf("%d %d %d", &dd, &mm, &yyyy);
 switch(mm-1)
 {
 case 12: totalsum+=31;
